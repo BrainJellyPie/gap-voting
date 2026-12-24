@@ -1,0 +1,13 @@
+numpy==2.5.3
+scipy==1.18.1
+pandas
+scikit-learn==1.9.1
+lightgbm==4.7.0
+torch==2.16.0
+implicit==0.7.3
+pymatgen==2026.10.24
+smact==3.0.2
+elementembeddings==0.8.0
+fsspec
+aiohttp
+pyarrow
